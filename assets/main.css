@@ -93,11 +93,14 @@ footer a { color: inherit; font-weight: inherit }
 
 /* Team, teaching, openings, contact */
 .jump { display: flex; gap: .75rem 1.5rem; flex-wrap: wrap }
-.members { padding: 0; list-style: none }
-.members li { margin-bottom: .85rem }
-.members strong a { font-weight: 500 }
-.members small { display: block; color: var(--muted); font-size: .92rem }
-.members li > strong:not(:first-child) { font-weight: 400 }
+.members { padding-left: 1.75rem; margin: 0 }
+.members ul { list-style: square; padding-left: 1.55rem; margin: .35rem 0 0; color: #980000 }
+[data-theme="dark"] .members ul { color: var(--penn-red) }
+.members ul li::marker { color: var(--text) }
+.members ul, .members strong.western-purple { font-weight: 400 }
+.members > li + li { margin-top: .7rem }
+.members strong a { font-weight: 500; text-decoration: none }
+.team h3 small { color: var(--muted); font-size: .92rem }
 .team h2 { border-bottom: 1px solid var(--line); padding-bottom: .4rem }
 .open-positions, .teaching, .contact, .publications { max-width: 770px }
 .teaching li { margin-bottom: .65rem }
@@ -151,6 +154,7 @@ address { margin: 1.5rem 0; font-style: normal; line-height: 1.7 }
   .paper { display: block }
   .venue { width: fit-content; margin-bottom: .35rem; padding: .12rem .65rem }
   dl { column-gap: 1rem }
+  .team h3 small { display: block; margin-top: .35rem }
   .teaching dl { display: block }
   .teaching dd { margin-bottom: .8rem }
   footer { position: static }
