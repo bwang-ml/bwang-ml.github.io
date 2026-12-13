@@ -17,6 +17,7 @@
   --footer: #1c1c1d;
   --caption: #eee;
   color-scheme: light;
+  overflow-y: scroll;
   scroll-padding: 78px 0 58px;
 }
 :root[data-theme="dark"] {
@@ -92,17 +93,22 @@ footer a { color: inherit; font-weight: inherit }
 .updates time { white-space: nowrap; font-weight: 700 }
 
 /* Team, teaching, openings, contact */
+.team.container { width: min(1160px, 100% - 40px) }
 .jump { display: flex; gap: .75rem 1.5rem; flex-wrap: wrap }
 .members { padding-left: 1.75rem; margin: 0 }
 .members ul { list-style: square; padding-left: 1.55rem; margin: .35rem 0 0; color: #980000 }
 [data-theme="dark"] .members ul { color: var(--penn-red) }
 .members ul li::marker { color: var(--text) }
-.members ul, .members strong.western-purple { font-weight: 400 }
+.members ul, .members strong.western-purple { font-weight: 450 }
+.members li { text-wrap: pretty }
+@media (min-width: 56rem) {
+  .members strong.western-purple { white-space: nowrap }
+}
 .members > li + li { margin-top: .7rem }
 .members strong a { font-weight: 500; text-decoration: none }
 .team h3 small { color: var(--muted); font-size: .92rem }
 .team h2 { border-bottom: 1px solid var(--line); padding-bottom: .4rem }
-.open-positions, .teaching, .contact, .publications { max-width: 770px }
+.open-positions, .teaching, .contact { max-width: 770px }
 .teaching li { margin-bottom: .65rem }
 dl { display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.5rem }
 dd { margin: 0 }
