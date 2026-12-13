@@ -112,6 +112,9 @@ footer a { color: inherit; font-weight: inherit }
 .team h2 { border-bottom: 1px solid var(--line); padding-bottom: .4rem }
 .open-positions, .teaching, .contact { max-width: 770px }
 .open-positions strong.western-purple { font-weight: 400 }
+@media (min-width: 52rem) {
+  .phd-admissions { letter-spacing: -.014em }
+}
 .teaching li { margin-bottom: .65rem }
 dl { display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.5rem }
 dd { margin: 0 }
