@@ -81,7 +81,8 @@ footer a { color: inherit; font-weight: inherit }
 .profile .icon { width: 14px; height: 14px }
 .bio { display: flow-root; text-align: justify }
 .bio p:first-child a:not(:first-child) { white-space: nowrap }
-.about h1 a { font-weight: 450 }
+.about h1 { font-weight: 350; color: light-dark(#000, var(--text)); letter-spacing: -.025em }
+.about h1 .western-purple { font-weight: 450 }
 .updates .penn-red { font-weight: 450 }
 .recent { clear: both; padding-top: .65rem }
 .recent h2 { margin: 0 0 .6rem; font-size: 2rem }
