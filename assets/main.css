@@ -80,9 +80,8 @@ footer a { color: inherit; font-weight: inherit }
 .profile a { display: flex; align-items: center; gap: 7px; font: .78rem/1.6 monospace }
 .profile .icon { width: 14px; height: 14px }
 .bio { display: flow-root; text-align: justify }
+.bio p:first-child a:not(:first-child) { white-space: nowrap }
 .about h1 a { font-weight: 450 }
-.about h1 .divider { color: var(--muted); font-weight: 200; margin: 0 .06em }
-.about h1 [lang] { font: 400 .88em/1.2 "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif }
 .updates .penn-red { font-weight: 450 }
 .recent { clear: both; padding-top: .65rem }
 .recent h2 { margin: 0 0 .6rem; font-size: 2rem }
@@ -112,6 +111,7 @@ footer a { color: inherit; font-weight: inherit }
 .team h3 small { color: var(--muted); font-size: .92rem }
 .team h2 { border-bottom: 1px solid var(--line); padding-bottom: .4rem }
 .open-positions, .teaching, .contact { max-width: 770px }
+.open-positions strong.western-purple { font-weight: 400 }
 .teaching li { margin-bottom: .65rem }
 dl { display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.5rem }
 dd { margin: 0 }
