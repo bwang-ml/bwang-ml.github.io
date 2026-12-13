@@ -102,7 +102,10 @@ footer a { color: inherit; font-weight: inherit }
 .members ul, .members strong.western-purple { font-weight: 450 }
 .members li { text-wrap: pretty }
 @media (min-width: 56rem) {
-  .members strong.western-purple { white-space: nowrap }
+  .members > li > strong.western-purple { white-space: nowrap }
+}
+@media (min-width: 75rem) {
+  .members .award-list { letter-spacing: -.035em }
 }
 .members > li + li { margin-top: .7rem }
 .members strong a { font-weight: 500; text-decoration: none }
