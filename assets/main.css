@@ -132,7 +132,7 @@ address { margin: 1.5rem 0; font-style: normal; line-height: 1.7 }
 }
 .filters input::placeholder { color: var(--muted); opacity: 1 }
 .filters output { color: var(--muted); font-size: .9rem; grid-column: 1/-1 }
-.year h2 { border-top: 1px solid var(--line); padding-top: .5rem; margin: 1rem 0 .5rem; text-align: right; color: var(--muted); font-size: 2rem }
+.year h2 { border-top: 1px solid var(--line); padding-top: .5rem; margin: 1rem 0 .5rem; text-align: right; color: color-mix(in srgb, var(--muted) 20%, var(--bg)); font-size: 2rem }
 .paper { display: grid; grid-template-columns: 124px 1fr; align-items: start; gap: 1.5rem; margin-bottom: 1.6rem }
 .venue { padding: .2rem .4rem; background: var(--western-purple); color: white; border-radius: 3px; text-align: center; font-size: .81rem; font-weight: 600 }
 .paper h3 { font-size: 1rem; font-weight: 650; line-height: 1.5; margin: 0 }
