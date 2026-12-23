@@ -1,3 +1,3 @@
-# Boyu Wang | 王博予
+# Boyu Wang
 
 [Personal website](https://bwang-ml.github.io/)
